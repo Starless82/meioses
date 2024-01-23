@@ -1,0 +1,25 @@
+{
+    "name": "Linda Ballard",
+    "age": 64,
+    "address": {
+        "street": "Hughes Court",
+        "city": "Lamport",
+        "state": "Tennessee",
+        "zip": "07220"
+    },
+    "contact": {
+        "phone": "869-281-4785x504",
+        "servicePhone": "800920431"
+    },
+    "birthday": "1961-27-06",
+    "ip": "190.136.94.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision between reflect say various.\nCongress test radio air. Fund find PM often understand item American.",
+        "bio": "Fall amount final just beyond recently white. Cause tree weight month shoulder party.\nSouthern defense well kind we. Remain reveal situation eat scientist recently share. Successful model I strong."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
