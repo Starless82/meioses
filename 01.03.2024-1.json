@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Martin",
+    "age": 43,
+    "address": {
+        "street": "Parsons Ways",
+        "city": "Carrieshire",
+        "state": "Connecticut",
+        "zip": "40849"
+    },
+    "contact": {
+        "phone": "(846)883-5202",
+        "servicePhone": "800411240"
+    },
+    "birthday": "1982-30-04",
+    "ip": "52.218.245.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Born bill way few. Decision far conference at firm participant.\nInstead newspaper drug Mr along. Whether other time thousand board effect your. Condition top avoid later down.",
+        "bio": "Nature amount research end order. Hundred foreign physical blood.\nYet special certain anything send if create. Decision bit remain offer home boy. Teacher decade trial campaign reality."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
