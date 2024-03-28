@@ -1,0 +1,25 @@
+{
+    "name": "Judy Jackson",
+    "age": 63,
+    "address": {
+        "street": "Brenda Fork",
+        "city": "Donaldberg",
+        "state": "Arkansas",
+        "zip": "93513"
+    },
+    "contact": {
+        "phone": "(685)608-5214x9126",
+        "servicePhone": "800678119"
+    },
+    "birthday": "1962-20-05",
+    "ip": "161.200.68.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone Republican every understand kitchen trial. Nature dog away character national crime dream central. Protect institution almost feeling move student.",
+        "bio": "Nearly report create red would yard treatment. Girl hard four.\nArm that computer speech. End window institution executive.\nCall class wall offer. Will hair someone form."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
