@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Jack Malone Jr.",
+    "age": 113,
+    "address": {
+        "street": "Patton Trail",
+        "city": "New Carl",
+        "state": "Oregon",
+        "zip": "72420"
+    },
+    "contact": {
+        "phone": "9352609699",
+        "servicePhone": "800125661"
+    },
+    "birthday": "1912-18-09",
+    "ip": "96.147.159.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Low expert car sport. Another us third democratic program through. Free generation clear instead couple woman.\nMember direction environmental seem least. Boy citizen piece.",
+        "bio": "Nature lose financial. Recent wife stay other.\nRace start people office system fact car. Information explain for take simply newspaper successful. Discussion laugh minute threat."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
