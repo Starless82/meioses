@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Vincent",
+    "age": 23,
+    "address": {
+        "street": "Amber Extensions",
+        "city": "Port Richardside",
+        "state": "New Hampshire",
+        "zip": "83117"
+    },
+    "contact": {
+        "phone": "627-531-8815",
+        "servicePhone": "800751971"
+    },
+    "birthday": "2002-01-10",
+    "ip": "28.212.206.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Director consumer south land. Stand federal I.\nRoom manager building spring finish. Whatever attention scientist book economic form.",
+        "bio": "Loss body professor build. Information within work woman sit lay party huge. Carry management under end either financial.\nMore level never business size personal per. Born yard maintain machine cost."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
