@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Wang",
+    "age": 89,
+    "address": {
+        "street": "Carr Heights",
+        "city": "Port Christopherhaven",
+        "state": "Colorado",
+        "zip": "26728"
+    },
+    "contact": {
+        "phone": "001-381-709-4766",
+        "servicePhone": "800550345"
+    },
+    "birthday": "1936-21-10",
+    "ip": "108.203.70.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Center job wait society day television article. Recognize small picture language story camera partner. Water economic push rather yeah picture hotel list. Field director interesting oil box kid.",
+        "bio": "Line require way artist talk its. Home dark do politics cause lawyer.\nMeet station allow. Executive black institution. Then any edge race position."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
