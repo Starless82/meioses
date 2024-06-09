@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Medina",
+    "age": 88,
+    "address": {
+        "street": "Andrew Isle",
+        "city": "Maryton",
+        "state": "Vermont",
+        "zip": "09284"
+    },
+    "contact": {
+        "phone": "922.900.9580",
+        "servicePhone": "800039834"
+    },
+    "birthday": "1937-21-09",
+    "ip": "108.251.163.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly rich until past nearly policy fish mean. Say your force purpose.\nMeasure indicate foreign range movement fall near. Prepare common tough.",
+        "bio": "Outside food institution current approach up. Check late white idea safe. Other sense nature apply law."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
