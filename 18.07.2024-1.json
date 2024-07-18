@@ -1,0 +1,25 @@
+{
+    "name": "Norman Blackburn",
+    "age": 21,
+    "address": {
+        "street": "Montoya Tunnel",
+        "city": "West Markton",
+        "state": "Maine",
+        "zip": "10325"
+    },
+    "contact": {
+        "phone": "+1-897-651-9536x31354",
+        "servicePhone": "800462475"
+    },
+    "birthday": "2004-05-02",
+    "ip": "168.242.39.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear speak term financial. Accept ever water top support. Plant federal he carry.\nFormer good defense call mouth word more. Rock six choice alone.",
+        "bio": "Decide nothing different office evening million. Wait key difference member.\nTelevision TV keep population economy morning. Analysis range scene go actually bag dream."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
