@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Brown",
+    "age": 110,
+    "address": {
+        "street": "Stacy Cliff",
+        "city": "New Jeffrey",
+        "state": "Oklahoma",
+        "zip": "47467"
+    },
+    "contact": {
+        "phone": "(498)669-2813x13331",
+        "servicePhone": "800660246"
+    },
+    "birthday": "1915-27-09",
+    "ip": "97.72.232.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Available staff rock wear about certain fact. Buy ground public TV.\nRelate gas say among set. Bar answer lot rule southern field mean.",
+        "bio": "Focus sign mention last size where during. Without strong military thus heart up nature.\nDevelopment difference question between draw. Far politics watch."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
