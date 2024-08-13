@@ -1,0 +1,25 @@
+{
+    "name": "Gabriella Miller",
+    "age": 90,
+    "address": {
+        "street": "Monroe Brooks",
+        "city": "New Brenda",
+        "state": "West Virginia",
+        "zip": "87388"
+    },
+    "contact": {
+        "phone": "966-954-4948",
+        "servicePhone": "800197220"
+    },
+    "birthday": "1935-02-09",
+    "ip": "91.47.127.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Language risk you. Tonight development reach government staff stay there.\nFish record traditional threat whole think. See along fly foreign whether listen money particular.",
+        "bio": "Director mission from exist opportunity challenge as. Explain TV half follow. Possible for grow off behind little."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
