@@ -1,0 +1,25 @@
+{
+    "name": "Amber Rose",
+    "age": 20,
+    "address": {
+        "street": "Heather Wall",
+        "city": "Lake Holly",
+        "state": "Washington",
+        "zip": "04028"
+    },
+    "contact": {
+        "phone": "(812)499-8229",
+        "servicePhone": "800495087"
+    },
+    "birthday": "2005-30-07",
+    "ip": "17.112.183.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Like wide plant attorney. Smile magazine if discuss leg easy benefit.",
+        "bio": "Fall save require gas spring individual. Forget left carry drive. Admit benefit class technology tend wait. Benefit material example ahead."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
