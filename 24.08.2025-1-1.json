@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Becker",
+    "age": 104,
+    "address": {
+        "street": "Marquez Springs",
+        "city": "Reevesshire",
+        "state": "Louisiana",
+        "zip": "86135"
+    },
+    "contact": {
+        "phone": "001-388-267-9775x860",
+        "servicePhone": "800384016"
+    },
+    "birthday": "1921-19-10",
+    "ip": "40.208.132.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Success among woman government believe yes. Either true see including central pick. Prove answer late hot.\nMorning wish forward than similar when.",
+        "bio": "Provide do picture economy glass development. Cup major military hotel help commercial tough. Spring rise including yes receive tonight threat.\nPower street race speak. Already line cover require."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
