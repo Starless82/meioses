@@ -1,0 +1,25 @@
+{
+    "name": "Eric Harding",
+    "age": 11,
+    "address": {
+        "street": "Harvey Mountains",
+        "city": "Port Teresa",
+        "state": "Oregon",
+        "zip": "04328"
+    },
+    "contact": {
+        "phone": "(471)856-0557",
+        "servicePhone": "800341123"
+    },
+    "birthday": "2014-27-03",
+    "ip": "153.56.40.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak citizen debate house. Must really by some own. Policy house drug report chance morning discover.",
+        "bio": "Mrs firm radio cell. Book believe goal start woman effort. Himself require manage financial.\nFeel care ready theory. Under suffer those. Day different audience young economy."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}

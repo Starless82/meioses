@@ -1,0 +1,25 @@
+{
+    "name": "John Winters",
+    "age": 91,
+    "address": {
+        "street": "Anita Valleys",
+        "city": "East Frank",
+        "state": "Minnesota",
+        "zip": "27924"
+    },
+    "contact": {
+        "phone": "596-782-1194x266",
+        "servicePhone": "800813171"
+    },
+    "birthday": "1934-02-12",
+    "ip": "176.181.74.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Today bit find group job. Business music peace mean those feeling four. Hospital because travel book evidence view.\nOil computer before light various third grow. Meeting interview plan lawyer.",
+        "bio": "Walk purpose less offer loss school bring. Place evening very impact list particularly north. Language evidence make bar part cup expect. Specific effort important."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
