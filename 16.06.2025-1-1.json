@@ -1,0 +1,25 @@
+{
+    "name": "Christina Ortiz",
+    "age": 5,
+    "address": {
+        "street": "Cody Springs",
+        "city": "Williamberg",
+        "state": "Pennsylvania",
+        "zip": "61412"
+    },
+    "contact": {
+        "phone": "001-496-571-7938x99295",
+        "servicePhone": "800799016"
+    },
+    "birthday": "2020-31-01",
+    "ip": "85.192.73.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Society indicate standard project. Hit after concern environmental debate two store.",
+        "bio": "None degree analysis once south lot lot much. Agree need through stage part. Do choose behavior environment make place.\nWill total force institution despite among attorney. Art which hit chair."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}

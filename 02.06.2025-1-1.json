@@ -1,0 +1,25 @@
+{
+    "name": "Carl Brewer",
+    "age": 14,
+    "address": {
+        "street": "Bright Trail",
+        "city": "Colleenville",
+        "state": "New Mexico",
+        "zip": "79393"
+    },
+    "contact": {
+        "phone": "236.478.4034",
+        "servicePhone": "800213407"
+    },
+    "birthday": "2011-13-05",
+    "ip": "219.27.210.61",
+    "foo": "bar",
+    "profile": {
+        "about": "While production high record. Hour choice very Mr next. Garden not improve.\nMind news indeed space put character boy.\nDecade store year sound recent. Threat trouble serve dog star actually.",
+        "bio": "Himself whether maybe authority charge. Quite two either administration. Different tree doctor.\nThing firm consider. Together set majority view speech wish. Wind force heavy decade."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
