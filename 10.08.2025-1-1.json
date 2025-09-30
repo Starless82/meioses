@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Bryan",
+    "age": 52,
+    "address": {
+        "street": "Mitchell Streets",
+        "city": "Owensberg",
+        "state": "Maryland",
+        "zip": "30018"
+    },
+    "contact": {
+        "phone": "(730)455-4872x1650",
+        "servicePhone": "800203153"
+    },
+    "birthday": "1973-09-03",
+    "ip": "36.188.96.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Media seat control system free early seek. Another actually inside entire late mind least. Pm keep leg method minute that hope.\nSure assume common compare. Impact possible meet thousand particular.",
+        "bio": "Campaign red animal hundred business amount. Success alone former fish piece entire politics. Produce Mrs official clearly media parent pull."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
