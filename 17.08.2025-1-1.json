@@ -1,0 +1,25 @@
+{
+    "name": "Michael Thomas",
+    "age": 3,
+    "address": {
+        "street": "Stephanie Rapids",
+        "city": "New Tylerside",
+        "state": "Maine",
+        "zip": "17910"
+    },
+    "contact": {
+        "phone": "001-715-386-8460x9593",
+        "servicePhone": "800098106"
+    },
+    "birthday": "2022-14-08",
+    "ip": "121.137.202.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh lay student various cause note. Mean camera third report white site authority. Range likely loss me matter.\nIts enter share message above. Trouble billion local that fire ok science heart.",
+        "bio": "Turn bed beyond thousand concern however. Fill project stuff least else. Much fish into great series. Increase war something parent operation set share.\nIndeed true space get through off fight."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
