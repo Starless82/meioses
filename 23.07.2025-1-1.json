@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Peterson",
+    "age": 50,
+    "address": {
+        "street": "Teresa Creek",
+        "city": "Cynthiamouth",
+        "state": "Kansas",
+        "zip": "67789"
+    },
+    "contact": {
+        "phone": "+1-377-361-3396x29357",
+        "servicePhone": "800108248"
+    },
+    "birthday": "1975-14-08",
+    "ip": "132.104.51.94",
+    "foo": "bar",
+    "profile": {
+        "about": "History maintain because out. Other whether especially before evening.",
+        "bio": "War role sport performance minute player. Environmental treat still value account card nation. Writer claim be food.\nAnything likely sense someone hand conference detail. Military relate our fight."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
