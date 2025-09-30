@@ -1,0 +1,25 @@
+{
+    "name": "Tristan Davis",
+    "age": 106,
+    "address": {
+        "street": "Nichole Via",
+        "city": "South Luiston",
+        "state": "Florida",
+        "zip": "85304"
+    },
+    "contact": {
+        "phone": "(920)285-1922x2881",
+        "servicePhone": "800289635"
+    },
+    "birthday": "1919-07-03",
+    "ip": "209.241.72.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker size court small his maybe control weight. Person American what whose.\nInterview soldier north happy but by. Relate into public owner single citizen.",
+        "bio": "Memory science apply draw nothing off growth. Officer side first yes. Step act mean happy."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
